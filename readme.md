@@ -10,11 +10,11 @@
 <img src="https://raw.githubusercontent.com/KGF-143/Profail/refs/heads/main/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6-%D9%A0%D9%A4-%D9%A2%D9%A4-%D9%A1%D9%A5-%D9%A4%D9%A8-%D9%A4%D9%A8-%D9%A7%D9%A8%D9%A2_com.termux.jpg" width="100" height="180" align="right">
 <center>
  
-<a href="https://Instagram.com/eu4.ip" target="_blank"><img src="https://github.com/KGF-143/MAHADI-143/main/Image/instagram.png" alt="alt text" width="81" height="81"></a> 
+<a href="https://Instagram.com/eu4.ip" target="_blank"><img src="https://github.com/MAHADI-143/MAHADI-143/main/Image/instagram.png" alt="alt text" width="81" height="81"></a> 
 <a href="https://t.me/ru4ili"><img src="https://github.com/MAHADI-143/MAHADI-143/blob/main/Image/telegram.png" alt="alt text" width="81" height="81"></a>
 <a href="https://www.facebook.com/eu4.il" target="_blank"><img src="https://github.com/MAHADI-143/MAHADI-143/blob/main/Image/facebook.png" alt="alt text" width="81" height="81"></a> <a href="https://youtube.com/@MR-MAFIA"><img src="https://github.com/MAHADI-143/MAHADI-143/blob/main/Image/youtube.png" alt="alt text" width="81" height="81"></a> 
  
-__𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴__🩵🩷💖💙💜🖤🩶
+MOHAMED PROGRAMER ✅
  
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&random=false&width=435&lines=MOHAMED+AMINE+KGF;IT'S+NOT+A+NAME;IT'S+BRAND+BROTHER)](https://git.io/typing-svg)
  
@@ -33,4 +33,4 @@ __𝗣𝗿𝗼𝗴𝗿𝗮𝗺𝗺𝗶𝗻𝗴__🩵🩷💖💙💜🖤🩶
     </a>
   </tr>
    <tr>
-    <td colspan="2" align="center"> <a href="https://git.io/streak-stats"> <img src="http://github-readme-streak-stats.herokuapp.com?user=KGF-143&hide_border=true&background=f6f8fa&stroke=001427&ring=e36414&fire=e36414&currStreakNum=03045e&sideNums=03045e&currStreakLabel=03045e&sideLabels=240046&dates=fb5607&date_format=j%20M%5B%20Y%5D" alt ="Mahadi's GitHub Readme Streak Stats"/> </a>  </td> 
+    <td colspan="2" align="center"> <a href="https://git.io/streak-stats"> <img src="http://github-readme-streak-stats.herokuapp.com?user=KGF-143&hide_border=true&background=f6f8fa&stroke=001427&ring=e36414&fire=e36414&currStreakNum=03045e&sideNums=03045e&currStreakLabel=03045e&sideLabels=240046&dates=fb5607&date_format=j%20M%5B%20Y%5D" alt ="MOAHMED KGF GitHub Readme Streak Stats"/> </a>  </td> 
